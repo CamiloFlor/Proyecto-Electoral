@@ -70,7 +70,7 @@
 
                     <div class="fila-dependencia">
                         <div class="campo">
-                            <label>Dependencia</label>
+                            <label>Partido</label>
                             <input type="text" name="dependencia[]" required>
                         </div>
 
