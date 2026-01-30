@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+.contenedor-candidato {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Filtros */
+.filtros {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filtros select {
+    padding: 8px;
+    min-width: 180px;
+}
+
+/* Cuadritos */
+.tipo-conteo {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.tipo-box {
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+}
+
+.tipo-box.activo {
+    background: #2c3e50;
+    color: #fff;
+}
+
+/* Gráfico */
+.grafico {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    height: 300px;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.barra {
+    width: 60px;
+    background: #3498db;
+    height: 100px;
+    transition: all 0.3s ease;
+}
